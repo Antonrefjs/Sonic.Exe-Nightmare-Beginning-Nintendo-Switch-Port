@@ -22,7 +22,7 @@ Manual installation via `gmrunner`
 > **Note:** A standard, unmodified Android APK file will not work “out of the box”—it requires the adapted resources from this repository to run.
 
 1. Download the latest version of the **gmrunner** engine for Nintendo Switch (`gmrunner.nro`).
-2. Create a folder named `/switch/gmrunner/` on your SD card and place `sonicnb.nro` inside it.
+2. Create a folder named `/switch/gmrunner/` on your SD card and place `sonic_nb.nro` inside it.
 3. Download the adapted resource files from this repository (or extract them from the APK using the changes from the project) and copy them to the same folder next to the `.nro` file.
 
 ## Running on Nintendo Switch
