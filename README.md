@@ -1,4 +1,5 @@
 # Sonic.Exe: Nightmare Beginning — Nintendo Switch Port
+<img width="256" height="256" alt="coverja" src="https://github.com/user-attachments/assets/55f7f67c-8228-48e6-987c-87425242ff11" />
 
 An unofficial port of the fan-made game **Sonic.Exe: Nightmare Beginning** for modded Nintendo Switch consoles (Atmosphere) based on the **gmrunner** engine.
 
